@@ -11,15 +11,14 @@ class Baratheon(Character):
         self.eyes = "brown"
         self.hairs = "dark"
 
-    def __str__(self):
-        """Return the string representation of a Baratheon."""
-        return f"Vector: ('{self.family_name}', '{self.eyes}', " \
-               f"'{self.hairs}')"
-
     def __repr__(self):
         """Return the official representation of a Baratheon."""
-        return f"Vector: ('{self.family_name}', '{self.eyes}', " \
-               f"'{self.hairs}')"
+        return (f"Vector: ('{self.family_name}', '{self.eyes}', "
+                f"'{self.hairs}')")
+
+    def __str__(self):
+        """Return the string representation of a Baratheon."""
+        return self.__repr__()
 
 
 class Lannister(Character):
@@ -32,15 +31,14 @@ class Lannister(Character):
         self.eyes = "blue"
         self.hairs = "light"
 
-    def __str__(self):
-        """Return the string representation of a Lannister."""
-        return f"Vector: ('{self.family_name}', '{self.eyes}', " \
-               f"'{self.hairs}')"
-
     def __repr__(self):
         """Return the official representation of a Lannister."""
-        return f"Vector: ('{self.family_name}', '{self.eyes}', " \
-               f"'{self.hairs}')"
+        return (f"Vector: ('{self.family_name}', '{self.eyes}', "
+                f"'{self.hairs}')")
+
+    def __str__(self):
+        """Return the string representation of a Lannister."""
+        return self.__repr__()
 
     @classmethod
     def create_lannister(cls, first_name, is_alive=True):
