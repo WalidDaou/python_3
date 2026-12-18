@@ -22,7 +22,6 @@ class Stark(Character):
         """Initialize a Stark character."""
         super().__init__(first_name, is_alive)
 
-        
 
 def main():
     """Test the Character and Stark classes."""
